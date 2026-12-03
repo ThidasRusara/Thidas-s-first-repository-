@@ -2,7 +2,8 @@
 
 ### 🚀 Welcome to my very first GitHub repository!
 
-Welcome to **Thidas's First Repo** — the beginning of my journey into the world of programming, Robotic engineering and AI progaming.
+Welcome to **Thidas's First Repo** — the beginning of my journey into the world of programming, Robotic engineering and AI progaming,arduino coder
+.
 
 This repository is where my coding journey starts. I'm here to learn, experiment, make mistakes, solve problems, and most importantly, keep improving every day.
 
